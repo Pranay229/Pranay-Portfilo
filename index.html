@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pranay Kumar.Mallem - Cybersecurity Engineer & Ethical Hacker Portfolio">
+    <title>Pranay Kumar | Cybersecurity Engineer</title>
+
+    <!-- Google Fonts: Inter (sans-serif) & Fira Code (monospace) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Inter:wght@300;400;600;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <!-- Boot Sequence Animation -->
+    <div id="boot-screen" class="boot-screen">
+        <div class="terminal-content">
+            <p id="boot-text"></p>
+            <span class="cursor">_</span>
+        </div>
+    </div>
+
+    <!-- Background Animation Canvas -->
+    <canvas id="matrix-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar glass-effect">
+        <div class="nav-container">
+            <a href="#home" class="logo"><span class="neon-blue">PK</span><span class="neon-green">_</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#journey">Journey</a></li>
+                <li><a href="#contact" class="btn-outline-sm">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section-padding">
+            <div class="hero-content">
+                <p class="mono neon-green text-sm">&gt; initialize user...</p>
+                <h1 class="hero-title">Pranay Kumar<span class="blink">_</span></h1>
+                <h2 class="hero-subtitle">
+                    <span id="typewriter-text" class="neon-blue"></span><span class="cursor blink">|</span>
+                </h2>
+                <p class="hero-desc text-muted">
+                    Securing systems, protecting data, and defending against cyber threats.<br>
+                    Passionate about ethical hacking, vulnerability assessment, and continuous learning.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn-primary glow-effect">View Projects</a>
+                    <a href="#contact" class="btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- Abstract cyber ring or logo goes here via CSS -->
+                <div class="cyber-ring"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section-padding reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="neon-blue">01.</span> About Me</h2>
+                    <div class="header-line"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>Hello! I'm <span class="neon-green font-semibold">Pranay Kumar</span>, a dedicated
+                            Cybersecurity Engineer with a profound passion for ethical hacking and digital forensics.
+                        </p>
+                        <p>My journey into the world of cybersecurity began with a simple curiosity about how networks
+                            operate, which quickly evolved into a deep dive into securing complex systems. I thrive on
+                            uncovering vulnerabilities before malicious actors do and fortifying defenses against modern
+                            cyber threats.</p>
+                        <p>I maintain a continuous learning mindset, staying up-to-date with the latest security
+                            advisories, exploit techniques, and defensive strategies. When I'm not analyzing network
+                            traffic or participating in CTFs, I'm building real-world tools to automate security
+                            workflows.</p>
+                    </div>
+                    <div class="about-visual glass-panel">
+                        <div class="terminal-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="terminal-body mono text-sm">
+                            <p><span class="neon-blue">root@pranay:~$</span> whoami</p>
+                            <p class="text-muted">cyber_engineer</p>
+                            <p><span class="neon-blue">root@pranay:~$</span> cat stats.txt</p>
+                            <ul class="stats-list text-muted">
+                                <li>OS: Linux (Kali/Parrot)</li>
+                                <li>Role: Ethical Hacker</li>
+                                <li>Status: Active & Learning</li>
+                            </ul>
+                            <p><span class="neon-blue">root@pranay:~$</span> <span class="cursor blink">_</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section-padding reveal">
+            <div class="container">
+                <div class="section-header right">
+                    <div class="header-line"></div>
+                    <h2 class="section-title"><span class="neon-blue">02.</span> Arsenal</h2>
+                </div>
+                <div class="skills-grid">
+                    <!-- Category 1 -->
+                    <div class="skill-card glass-panel hover-glow-green">
+                        <div class="skill-icon">🌐</div>
+                        <h3>Networking</h3>
+                        <ul class="skill-list mono text-sm text-muted">
+                            <li>TCP/IP Architecture</li>
+                            <li>OSI Model Deep Dive</li>
+                            <li>Subnetting & Routing</li>
+                            <li>Network Protocols</li>
+                        </ul>
+                    </div>
+                    <!-- Category 2 -->
+                    <div class="skill-card glass-panel hover-glow-blue">
+                        <div class="skill-icon">🛠️</div>
+                        <h3>Tools</h3>
+                        <ul class="skill-list mono text-sm text-muted">
+                            <li>Wireshark</li>
+                            <li>Nmap / Masscan</li>
+                            <li>Metasploit Framework</li>
+                            <li>Burp Suite Pro</li>
+                        </ul>
+                    </div>
+                    <!-- Category 3 -->
+                    <div class="skill-card glass-panel hover-glow-green">
+                        <div class="skill-icon">💻</div>
+                        <h3>Programming</h3>
+                        <ul class="skill-list mono text-sm text-muted">
+                            <li>Python (Automation)</li>
+                            <li>Bash Scripting</li>
+                            <li>JavaScript / Web APIs</li>
+                            <li>C / C++ (Basics)</li>
+                        </ul>
+                    </div>
+                    <!-- Category 4 -->
+                    <div class="skill-card glass-panel hover-glow-blue">
+                        <div class="skill-icon">🛡️</div>
+                        <h3>Security</h3>
+                        <ul class="skill-list mono text-sm text-muted">
+                            <li>Web App Security (OWASP)</li>
+                            <li>Vulnerability Assessment</li>
+                            <li>Penetration Testing</li>
+                            <li>Cryptography Basics</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section-padding reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="neon-blue">03.</span> Operations</h2>
+                    <div class="header-line"></div>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-panel">
+                        <div class="project-content">
+                            <p class="project-overline mono neon-green">Featured Project</p>
+                            <h3 class="project-title">Python Vulnerability Scanner</h3>
+                            <div class="project-description text-muted">
+                                <p>An automated network vulnerability scanner built in Python. Features threaded port
+                                    scanning, service version detection, and integration with CVE databases to report
+                                    known vulnerabilities.</p>
+                            </div>
+                            <ul class="project-tech mono text-sm">
+                                <li>Python</li>
+                                <li>Sockets</li>
+                                <li>Threading</li>
+                                <li>NVD API</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="#" class="icon-link" aria-label="GitHub">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <path
+                                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                        </path>
+                                    </svg>
+                                </a>
+                                <a href="#" class="icon-link" aria-label="Live Demo">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                        <polyline points="15 3 21 3 21 9"></polyline>
+                                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-panel reverse">
+                        <div class="project-content">
+                            <p class="project-overline mono neon-blue">Analysis Tool</p>
+                            <h3 class="project-title">Network Traffic Analysis</h3>
+                            <div class="project-description text-muted">
+                                <p>Comprehensive analysis of PCAP files to detect anomalous behavior, identify potential
+                                    data exfiltration, and pinpoint rogue devices within a simulated corporate network
+                                    environment.</p>
+                            </div>
+                            <ul class="project-tech mono text-sm">
+                                <li>Wireshark</li>
+                                <li>TShark</li>
+                                <li>TCP/IP</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="#" class="icon-link" aria-label="GitHub">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <path
+                                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                        </path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-panel">
+                        <div class="project-content">
+                            <p class="project-overline mono neon-green">Security Tool</p>
+                            <h3 class="project-title">Password Cracker & Auditor</h3>
+                            <div class="project-description text-muted">
+                                <p>A custom script designed to perform dictionary attacks and brute-force testing
+                                    against offline hashes to evaluate password strength policies for organizations.</p>
+                            </div>
+                            <ul class="project-tech mono text-sm">
+                                <li>Python</li>
+                                <li>Hashcat</li>
+                                <li>Cryptography</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="#" class="icon-link" aria-label="GitHub">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <path
+                                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                        </path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card glass-panel reverse">
+                        <div class="project-content">
+                            <p class="project-overline mono neon-blue">Testing Environment</p>
+                            <h3 class="project-title">Web App Security Testing Lab</h3>
+                            <div class="project-description text-muted">
+                                <p>Deployed and configured a local environment containing intentionally vulnerable web
+                                    applications (like DVWA and OWASP Juice Shop) to practice exploiting top web
+                                    vulnerabilities safely.</p>
+                            </div>
+                            <ul class="project-tech mono text-sm">
+                                <li>Docker</li>
+                                <li>Burp Suite</li>
+                                <li>OWASP Top 10</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="#" class="icon-link" aria-label="GitHub">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <path
+                                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                        </path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Journey & Certifications Section -->
+        <section id="journey" class="journey section-padding reveal">
+            <div class="container">
+                <div class="journey-certs-container">
+
+                    <!-- Timeline -->
+                    <div class="timeline-wrapper">
+                        <div class="section-header">
+                            <h2 class="section-title"><span class="neon-blue">04.</span> Activity Log</h2>
+                        </div>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content glass-panel">
+                                    <p class="timeline-date mono neon-green">Present</p>
+                                    <h4 class="timeline-title">Building Custom Security Tools</h4>
+                                    <p class="text-sm text-muted">Developing automated vulnerability scanners and
+                                        password auditing scripts.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content glass-panel">
+                                    <p class="timeline-date mono neon-blue">Recent</p>
+                                    <h4 class="timeline-title">Learned Penetration Testing</h4>
+                                    <p class="text-sm text-muted">Deep dive into Metasploit, Burp Suite, and exploiting
+                                        web application vulnerabilities.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content glass-panel">
+                                    <p class="timeline-date mono neon-green">Past</p>
+                                    <h4 class="timeline-title">Started Networking Basics</h4>
+                                    <p class="text-sm text-muted">Mastered TCP/IP, the OSI model, and network traffic
+                                        analysis using Wireshark.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Certifications -->
+                    <div class="certs-wrapper">
+                        <div class="section-header right">
+                            <h2 class="section-title"><span class="neon-blue">05.</span> Credentials</h2>
+                        </div>
+                        <div class="certs-grid">
+                            <div class="cert-card glass-panel hover-glow-green">
+                                <div class="cert-icon">🏆</div>
+                                <div class="cert-info">
+                                    <h4>CompTIA Security+(In Progress)</h4>
+                                    <p class="mono text-sm text-muted">Core cybersecurity principles.</p>
+                                </div>
+                            </div>
+                            <div class="cert-card glass-panel hover-glow-blue">
+                                <div class="cert-icon">🏆</div>
+                                <div class="cert-info">
+                                    <h4>Google Cybersecurity(In Progress)</h4>
+                                    <p class="mono text-sm text-muted">Professional Certificate.</p>
+                                </div>
+                            </div>
+                            <div class="cert-card glass-panel hover-glow-green">
+                                <div class="cert-icon">⏳</div>
+                                <div class="cert-info">
+                                    <h4>CEH (In Progress)</h4>
+                                    <p class="mono text-sm text-muted">Certified Ethical Hacker.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding reveal">
+            <div class="container">
+                <div class="section-header center">
+                    <h2 class="section-title"><span class="neon-blue">06.</span> Establish Connection</h2>
+                    <div class="header-line center-line"></div>
+                </div>
+                <div class="contact-content text-center">
+                    <p class="text-muted contact-desc">
+                        My inbox is always open. Whether you have a question, a project proposal, or just want to
+                        discuss the latest zero-day exploit, I'll try my best to get back to you!
+                    </p>
+                    <a href="mailto:pranay@example.com" class="btn-primary glow-effect contact-btn">Initiate
+                        Handshake</a>
+
+                    <form class="contact-form glass-panel">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Enter your message..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-outline-sm submit-btn">Transmit Data</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <div class="social-links">
+                <a href="#" aria-label="GitHub" class="hover-glow-green">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path
+                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                        </path>
+                    </svg>
+                </a>
+                <a href="#" aria-label="LinkedIn" class="hover-glow-blue">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+            </div>
+            <p class="mono text-sm text-muted mt-4">
+                Designed & Built with <span class="neon-green">♥</span> by Pranay Kumar<br>
+                © 2026 Cybersecurity Portfolio
+            </p>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="./main.js"></script>
+</body>
+
+</html>
